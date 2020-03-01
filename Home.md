@@ -3,6 +3,9 @@ Welcome to the Regular-Expressions wiki!
 IPv4 address
 [0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}
 
+Subnet with mask
+([0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\/[0-9]{1,2})
+
 MAC address
 ([0-9a-f]{2}[:-]){5}([0-9a-f]{2})
 
