@@ -6,6 +6,9 @@ IPv4 address
 MAC address
 ([0-9a-f]{2}[:-]){5}([0-9a-f]{2})
 
+GigabitEthernet Interface of a Cisco IOS device
+(GigabitEthernet)([0-9]\/[0-9]\/[0-9])
+
 UK National Health Service Number
 .*((national health service)|(health services authority)|(health authority)|(patient id)|(patient
 identification)|(patient no)|(patient number)).*(([0-9][0-9][0-9])|([0-9][0-9][0-9][0-9][0-9][0-9][0-
