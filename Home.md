@@ -9,6 +9,9 @@ MAC address
 GigabitEthernet Interface of a Cisco IOS device
 (GigabitEthernet)([0-9]\/[0-9]\/[0-9])
 
+Cisco IOS version
+([0-9]*.[0-9]*\([0-9]\))
+
 UK National Health Service Number
 .*((national health service)|(health services authority)|(health authority)|(patient id)|(patient
 identification)|(patient no)|(patient number)).*(([0-9][0-9][0-9])|([0-9][0-9][0-9][0-9][0-9][0-9][0-
